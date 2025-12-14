@@ -1,0 +1,2373 @@
+{
+	"info": {
+		"_postman_id": "1db3b5f7-f857-4262-aacf-47f9e106dad0",
+		"name": "ph_health_care",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "40269344"
+	},
+	"item": [
+		{
+			"name": "user",
+			"item": [
+				{
+					"name": "create_admin",
+					"protocolProfileBehavior": {
+						"disabledSystemHeaders": {}
+					},
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "Authorization",
+								"value": "{{adminToken}}",
+								"type": "text"
+							}
+						],
+						"body": {
+							"mode": "formdata",
+							"formdata": [
+								{
+									"key": "file",
+									"type": "file",
+									"src": "/C:/Users/MSI/Desktop/apply in germany embassy appointment.PNG"
+								},
+								{
+									"key": "data",
+									"value": "{\"password\":\"123456\",\n\"admin\":{\"name\":\"mdtawhidkhan3\",\"email\":\"mdtawhidkhan4@gmail.com\",\"contactNumber\":\"01738269416\"} }\n",
+									"type": "text"
+								}
+							]
+						},
+						"url": {
+							"raw": "http://localhost:3000/api/v1/user/create-admin",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "3000",
+							"path": [
+								"api",
+								"v1",
+								"user",
+								"create-admin"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "create_doctor",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "Authorization",
+								"value": "{{adminToken}}",
+								"type": "text"
+							}
+						],
+						"body": {
+							"mode": "formdata",
+							"formdata": [
+								{
+									"key": "file",
+									"type": "file",
+									"src": "/C:/Users/MSI/Desktop/20221104_115708.jpg"
+								},
+								{
+									"key": "data",
+									"value": "{\"password\": \"123456\",\n  \"doctor\": {\n    \"name\": \"Dr. wanur Khan\",\n    \"email\": \"drwanurkha2n@example.com\",\n    \n    \"contactNo\": \"01738269416\",\n    \"address\": \"Dhaka, Bangladesh\",\n    \"registrationNumber\": \"REG-56789\",\n    \"experience\": 5,\n    \"gender\": \"MALE\",\n    \"appiontentfree\": 1000,\n    \"qualification\": \"MBBS, FCPS\",\n    \"currentWorkingPlace\": \"Dhaka Medical College Hospital\",\n    \"designation\": \"Consultant (Medicine)\",\n    \"isDelete\": false,\n    \"averageRating\": 4.6\n    \n  }\n}\n",
+									"type": "text"
+								}
+							]
+						},
+						"url": {
+							"raw": "http://localhost:3000/api/v1/user/create-doctor",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "3000",
+							"path": [
+								"api",
+								"v1",
+								"user",
+								"create-doctor"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "create_patience",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "Authorization",
+								"value": "{{adminToken}}",
+								"type": "text"
+							}
+						],
+						"body": {
+							"mode": "formdata",
+							"formdata": [
+								{
+									"key": "file",
+									"type": "file",
+									"src": "/C:/Users/MSI/Desktop/5c656ad7-10e1-42b2-9143-d37e212b7599.jpg"
+								},
+								{
+									"key": "data",
+									"value": "{\"password\": \"123456\",\n \"patience\":{\n\"name\":\"md mijanur Rahman mijan\",\n \"email\":\"mdshazzadkhan5@gmail.com\",\n \"contactNumber\":\"0153454656\",\n \"address\":\"dhaka, bangladesh\"\n}\n}",
+									"type": "text"
+								}
+							]
+						},
+						"url": {
+							"raw": "http://localhost:3000/api/v1/user/create-patience",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "3000",
+							"path": [
+								"api",
+								"v1",
+								"user",
+								"create-patience"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "get all user",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"method": "GET",
+						"header": [
+							{
+								"key": "Authorization",
+								"value": "{{adminToken}}",
+								"type": "text"
+							}
+						],
+						"body": {
+							"mode": "formdata",
+							"formdata": [
+								{
+									"key": "file",
+									"type": "file",
+									"src": "/C:/Users/MSI/Desktop/20221104_115708.jpg"
+								},
+								{
+									"key": "data",
+									"value": "{\"password\": \"123456\",\n \"patience\":{\n\"name\":\"most hafiza\",\n \"email\":\"mosthafiza@gmail.com\",\n \"contactNumber\":\"0153454656\",\n \"address\":\"dhaka, bangladesh\"\n}\n}",
+									"type": "text"
+								}
+							]
+						},
+						"url": {
+							"raw": "http://localhost:3000/api/v1/user",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "3000",
+							"path": [
+								"api",
+								"v1",
+								"user"
+							],
+							"query": [
+								{
+									"key": "email",
+									"value": "mosthafiza@gmail.com",
+									"disabled": true
+								},
+								{
+									"key": "role",
+									"value": "SUPER_ADMIN",
+									"disabled": true
+								},
+								{
+									"key": "status",
+									"value": "ACTIVES",
+									"disabled": true
+								},
+								{
+									"key": "searchTerm",
+									"value": "tawhid",
+									"disabled": true
+								},
+								{
+									"key": "page",
+									"value": "2",
+									"disabled": true
+								},
+								{
+									"key": "limit",
+									"value": "2",
+									"disabled": true
+								},
+								{
+									"key": "sortBy",
+									"value": "createAt",
+									"disabled": true
+								},
+								{
+									"key": "sortOrder",
+									"value": "asc",
+									"disabled": true
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "get my profile",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"method": "GET",
+						"header": [
+							{
+								"key": "Authorization",
+								"value": "{{adminToken}}",
+								"type": "text"
+							}
+						],
+						"body": {
+							"mode": "formdata",
+							"formdata": [
+								{
+									"key": "file",
+									"type": "file",
+									"src": "/C:/Users/MSI/Desktop/20221104_115708.jpg"
+								},
+								{
+									"key": "data",
+									"value": "{\"password\": \"123456\",\n \"patience\":{\n\"name\":\"most hafiza\",\n \"email\":\"mosthafiza@gmail.com\",\n \"contactNumber\":\"0153454656\",\n \"address\":\"dhaka, bangladesh\"\n}\n}",
+									"type": "text"
+								}
+							]
+						},
+						"url": {
+							"raw": "http://localhost:3000/api/v1/user/me",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "3000",
+							"path": [
+								"api",
+								"v1",
+								"user",
+								"me"
+							],
+							"query": [
+								{
+									"key": "email",
+									"value": "mosthafiza@gmail.com",
+									"disabled": true
+								},
+								{
+									"key": "role",
+									"value": "SUPER_ADMIN",
+									"disabled": true
+								},
+								{
+									"key": "status",
+									"value": "ACTIVES",
+									"disabled": true
+								},
+								{
+									"key": "searchTerm",
+									"value": "tawhid",
+									"disabled": true
+								},
+								{
+									"key": "page",
+									"value": "2",
+									"disabled": true
+								},
+								{
+									"key": "limit",
+									"value": "2",
+									"disabled": true
+								},
+								{
+									"key": "sortBy",
+									"value": "createAt",
+									"disabled": true
+								},
+								{
+									"key": "sortOrder",
+									"value": "asc",
+									"disabled": true
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "changeUserStatus",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "Authorization",
+								"value": "{{adminToken}}",
+								"type": "text"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": " {\r\n    \"status\":\"BLOCKS\"\r\n  }\r\n",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost:3000/api/v1/user/change-status/4745ff98-8628-43db-97df-ae55fd1a6d2c",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "3000",
+							"path": [
+								"api",
+								"v1",
+								"user",
+								"change-status",
+								"4745ff98-8628-43db-97df-ae55fd1a6d2c"
+							],
+							"query": [
+								{
+									"key": "email",
+									"value": "mosthafiza@gmail.com",
+									"disabled": true
+								},
+								{
+									"key": "role",
+									"value": "SUPER_ADMIN",
+									"disabled": true
+								},
+								{
+									"key": "searchTerm",
+									"value": "tawhid",
+									"disabled": true
+								},
+								{
+									"key": "page",
+									"value": "2",
+									"disabled": true
+								},
+								{
+									"key": "limit",
+									"value": "2",
+									"disabled": true
+								},
+								{
+									"key": "sortBy",
+									"value": "createAt",
+									"disabled": true
+								},
+								{
+									"key": "sortOrder",
+									"value": "asc",
+									"disabled": true
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "update my profile",
+					"request": {
+						"method": "PATCH",
+						"header": [
+							{
+								"key": "Authorization",
+								"value": "{{patientToken}}",
+								"type": "text"
+							}
+						],
+						"body": {
+							"mode": "formdata",
+							"formdata": [
+								{
+									"key": "file",
+									"type": "file",
+									"src": "/C:/Users/MSI/Desktop/5c656ad7-10e1-42b2-9143-d37e212b7599.jpg"
+								},
+								{
+									"key": "data",
+									"value": " {\n    \"name\":\"mizanur rahman mizan\"\n  }",
+									"type": "text"
+								}
+							]
+						},
+						"url": {
+							"raw": "http://localhost:3000/api/v1/user/update-my-profile",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "3000",
+							"path": [
+								"api",
+								"v1",
+								"user",
+								"update-my-profile"
+							],
+							"query": [
+								{
+									"key": "email",
+									"value": "mosthafiza@gmail.com",
+									"disabled": true
+								},
+								{
+									"key": "role",
+									"value": "SUPER_ADMIN",
+									"disabled": true
+								},
+								{
+									"key": "searchTerm",
+									"value": "tawhid",
+									"disabled": true
+								},
+								{
+									"key": "page",
+									"value": "2",
+									"disabled": true
+								},
+								{
+									"key": "limit",
+									"value": "2",
+									"disabled": true
+								},
+								{
+									"key": "sortBy",
+									"value": "createAt",
+									"disabled": true
+								},
+								{
+									"key": "sortOrder",
+									"value": "asc",
+									"disabled": true
+								}
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "admin",
+			"item": [
+				{
+					"name": "get all admin",
+					"request": {
+						"method": "GET",
+						"header": [
+							{
+								"key": "Authorization",
+								"value": "{{adminToken}}",
+								"type": "text"
+							}
+						],
+						"url": {
+							"raw": "http://localhost:3000/api/v1/admin",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "3000",
+							"path": [
+								"api",
+								"v1",
+								"admin"
+							],
+							"query": [
+								{
+									"key": "email",
+									"value": "mdtawhidkhan@gmail.com",
+									"disabled": true
+								},
+								{
+									"key": "contactNumber",
+									"value": "01738269416",
+									"disabled": true
+								},
+								{
+									"key": "page",
+									"value": "1",
+									"disabled": true
+								},
+								{
+									"key": "limit",
+									"value": "2",
+									"disabled": true
+								},
+								{
+									"key": "searchTerm",
+									"value": "mdtawhidkhan1999@gmail.com",
+									"disabled": true
+								},
+								{
+									"key": "sortBy",
+									"value": "createAt",
+									"disabled": true
+								},
+								{
+									"key": "sortOrder",
+									"value": "desc",
+									"disabled": true
+								},
+								{
+									"key": "name",
+									"value": "tawhid",
+									"disabled": true
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "getSingleAdmin",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "http://localhost:3000/api/v1/admin/e347df0a-1c44-45b3-a38c-e5d45d9ea3f1235",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "3000",
+							"path": [
+								"api",
+								"v1",
+								"admin",
+								"e347df0a-1c44-45b3-a38c-e5d45d9ea3f1235"
+							],
+							"query": [
+								{
+									"key": "email",
+									"value": "mdtawhidkhan@gmail.com",
+									"disabled": true
+								},
+								{
+									"key": "contactNumbershfhg",
+									"value": "01738269416",
+									"disabled": true
+								},
+								{
+									"key": "searchTerm",
+									"value": "tawhidkhan",
+									"disabled": true
+								},
+								{
+									"key": "sortBy",
+									"value": "createAt",
+									"disabled": true
+								},
+								{
+									"key": "sortOrder",
+									"value": "desc",
+									"disabled": true
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "udateAdminData",
+					"request": {
+						"method": "PATCH",
+						"header": [
+							{
+								"key": "Authorization",
+								"value": "{{adminToken}}",
+								"type": "text"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n     \"name\":\"md tawhid khan\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost:3000/api/v1/admin/e347df0a-1c44-45b3-a38c-e5d45d9ea3f1",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "3000",
+							"path": [
+								"api",
+								"v1",
+								"admin",
+								"e347df0a-1c44-45b3-a38c-e5d45d9ea3f1"
+							],
+							"query": [
+								{
+									"key": "email",
+									"value": "mdtawhidkhan@gmail.com",
+									"disabled": true
+								},
+								{
+									"key": "contactNumbershfhg",
+									"value": "01738269416",
+									"disabled": true
+								},
+								{
+									"key": "searchTerm",
+									"value": "tawhidkhan",
+									"disabled": true
+								},
+								{
+									"key": "sortBy",
+									"value": "createAt",
+									"disabled": true
+								},
+								{
+									"key": "sortOrder",
+									"value": "desc",
+									"disabled": true
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "deleteAdminData",
+					"request": {
+						"method": "DELETE",
+						"header": [],
+						"url": {
+							"raw": "http://localhost:3000/api/v1/admin/33b71ddd-754a-4c3d-81de-061b29bd7455",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "3000",
+							"path": [
+								"api",
+								"v1",
+								"admin",
+								"33b71ddd-754a-4c3d-81de-061b29bd7455"
+							],
+							"query": [
+								{
+									"key": "email",
+									"value": "mdtawhidkhan@gmail.com",
+									"disabled": true
+								},
+								{
+									"key": "contactNumbershfhg",
+									"value": "01738269416",
+									"disabled": true
+								},
+								{
+									"key": "searchTerm",
+									"value": "tawhidkhan",
+									"disabled": true
+								},
+								{
+									"key": "sortBy",
+									"value": "createAt",
+									"disabled": true
+								},
+								{
+									"key": "sortOrder",
+									"value": "desc",
+									"disabled": true
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "softDeleteAdminData",
+					"request": {
+						"method": "DELETE",
+						"header": [],
+						"url": {
+							"raw": "http://localhost:3000/api/v1/admin/soft/a2b57a81-326e-408d-8c11-84d65a94c55e",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "3000",
+							"path": [
+								"api",
+								"v1",
+								"admin",
+								"soft",
+								"a2b57a81-326e-408d-8c11-84d65a94c55e"
+							],
+							"query": [
+								{
+									"key": "email",
+									"value": "mdtawhidkhan@gmail.com",
+									"disabled": true
+								},
+								{
+									"key": "contactNumbershfhg",
+									"value": "01738269416",
+									"disabled": true
+								},
+								{
+									"key": "searchTerm",
+									"value": "tawhidkhan",
+									"disabled": true
+								},
+								{
+									"key": "sortBy",
+									"value": "createAt",
+									"disabled": true
+								},
+								{
+									"key": "sortOrder",
+									"value": "desc",
+									"disabled": true
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "test router",
+					"request": {
+						"method": "DELETE",
+						"header": [],
+						"url": {
+							"raw": "http://localhost:3000/api/v1/admin/",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "3000",
+							"path": [
+								"api",
+								"v1",
+								"admin",
+								""
+							],
+							"query": [
+								{
+									"key": "email",
+									"value": "mdtawhidkhan@gmail.com",
+									"disabled": true
+								},
+								{
+									"key": "contactNumbershfhg",
+									"value": "01738269416",
+									"disabled": true
+								},
+								{
+									"key": "searchTerm",
+									"value": "tawhidkhan",
+									"disabled": true
+								},
+								{
+									"key": "sortBy",
+									"value": "createAt",
+									"disabled": true
+								},
+								{
+									"key": "sortOrder",
+									"value": "desc",
+									"disabled": true
+								}
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "auth",
+			"item": [
+				{
+					"name": "loginUser",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"email\":\"superadmin@gmail.com\",\r\n    \"password\":\"superadmin\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost:3000/api/v1/auth/login",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "3000",
+							"path": [
+								"api",
+								"v1",
+								"auth",
+								"login"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "refreshToken",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"url": {
+							"raw": "http://localhost:3000/api/v1/auth/refresh_token",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "3000",
+							"path": [
+								"api",
+								"v1",
+								"auth",
+								"refresh_token"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "changePassword",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "Authorization",
+								"value": "{{adminToken}}",
+								"type": "text"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"oldPassword\":\"123456\",\r\n    \"newPassword\":\"654321\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{url}}/auth/change-password",
+							"host": [
+								"{{url}}"
+							],
+							"path": [
+								"auth",
+								"change-password"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "forgetPassword",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "Authorization",
+								"value": "{{adminToken}}",
+								"type": "text"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"email\":\"mdtawhidkhan1998@gmail.com\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{url}}/auth/forget-password",
+							"host": [
+								"{{url}}"
+							],
+							"path": [
+								"auth",
+								"forget-password"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "resetPassword",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "Authorization",
+								"value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJlbWFpbCI6Im1kdGF3aGlka2hhbjE5OThAZ21haWwuY29tIiwicm9sZSI6IlNVUEVSX0FETUlOIiwiaWF0IjoxNzYxNzM1Njg5LCJleHAiOjE3NjE3Mzc0ODl9.WPQrkvjc8voTzacLBhWFBY6MytSRKPC2yLc7xmYz5Cc",
+								"type": "text"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"email\":\"mdtawhidkhan1998@gmail.com\",\r\n    \"newPassword\":\"123456\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{url}}/auth/reset-password",
+							"host": [
+								"{{url}}"
+							],
+							"path": [
+								"auth",
+								"reset-password"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "advertisement",
+			"item": [
+				{
+					"name": "createAdvertisement",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "Authorization",
+								"value": "{{adminToken}}",
+								"type": "text"
+							}
+						],
+						"body": {
+							"mode": "formdata",
+							"formdata": [
+								{
+									"key": "file",
+									"type": "file",
+									"src": "/D:/Videos/Alga Karo Go Khopar Badhan Mohd Rafi Nazrul Geeti(360P).mp4"
+								},
+								{
+									"key": "data",
+									"value": "{\"password\": \"123456\",\n  \"doctor\": {\n    \"name\": \"Dr. Tawhid Khan\",\n    \"email\": \"tawhid@example.com\",\n    \n    \"contactNo\": \"01738269416\",\n    \"address\": \"Dhaka, Bangladesh\",\n    \"registrationNumber\": \"REG-56789\",\n    \"experience\": 5,\n    \"gender\": \"MALE\",\n    \"appiontentfree\": 1000,\n    \"qualification\": \"MBBS, FCPS\",\n    \"currentWorkingPlace\": \"Dhaka Medical College Hospital\",\n    \"designation\": \"Consultant (Medicine)\",\n    \"isDelete\": false,\n    \"averageRating\": 4.6\n    \n  }\n}\n",
+									"type": "text",
+									"disabled": true
+								}
+							]
+						},
+						"url": {
+							"raw": "http://localhost:3000/api/v1/advertisement/create-advertisement",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "3000",
+							"path": [
+								"api",
+								"v1",
+								"advertisement",
+								"create-advertisement"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "specialities",
+			"item": [
+				{
+					"name": "createSpecialities",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "Authorization",
+								"value": "{{adminToken}}",
+								"type": "text"
+							}
+						],
+						"body": {
+							"mode": "formdata",
+							"formdata": [
+								{
+									"key": "file",
+									"type": "file",
+									"src": "/C:/Users/MSI/Desktop/5c656ad7-10e1-42b2-9143-d37e212b7599.jpg"
+								},
+								{
+									"key": "data",
+									"value": "{\"title\" : \"Cardiology\"\n}",
+									"type": "text"
+								}
+							]
+						},
+						"url": {
+							"raw": "http://localhost:3000/api/v1/specialities/create-specialities",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "3000",
+							"path": [
+								"api",
+								"v1",
+								"specialities",
+								"create-specialities"
+							],
+							"query": [
+								{
+									"key": "email",
+									"value": "mosthafiza@gmail.com",
+									"disabled": true
+								},
+								{
+									"key": "role",
+									"value": "SUPER_ADMIN",
+									"disabled": true
+								},
+								{
+									"key": "status",
+									"value": "ACTIVES",
+									"disabled": true
+								},
+								{
+									"key": "searchTerm",
+									"value": "tawhid",
+									"disabled": true
+								},
+								{
+									"key": "page",
+									"value": "2",
+									"disabled": true
+								},
+								{
+									"key": "limit",
+									"value": "2",
+									"disabled": true
+								},
+								{
+									"key": "sortBy",
+									"value": "createAt",
+									"disabled": true
+								},
+								{
+									"key": "sortOrder",
+									"value": "asc",
+									"disabled": true
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "getAllSpecialities",
+					"request": {
+						"method": "GET",
+						"header": [
+							{
+								"key": "Authorization",
+								"value": "{{adminToken}}",
+								"type": "text"
+							}
+						],
+						"url": {
+							"raw": "{{url}}/specialities",
+							"host": [
+								"{{url}}"
+							],
+							"path": [
+								"specialities"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "deleteSpecialities",
+					"request": {
+						"method": "DELETE",
+						"header": [
+							{
+								"key": "Authorization",
+								"value": "{{adminToken}}",
+								"type": "text"
+							}
+						],
+						"url": {
+							"raw": "{{url}}/specialities/98053fa2-cfb6-4d25-9fc3-44f8dc4db270",
+							"host": [
+								"{{url}}"
+							],
+							"path": [
+								"specialities",
+								"98053fa2-cfb6-4d25-9fc3-44f8dc4db270"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "doctor",
+			"item": [
+				{
+					"name": "getAllDoctor",
+					"request": {
+						"method": "GET",
+						"header": [
+							{
+								"key": "Authorization",
+								"value": "{{adminToken}}",
+								"type": "text"
+							}
+						],
+						"url": {
+							"raw": "{{url}}/doctor",
+							"host": [
+								"{{url}}"
+							],
+							"path": [
+								"doctor"
+							],
+							"query": [
+								{
+									"key": "page",
+									"value": "1",
+									"disabled": true
+								},
+								{
+									"key": "limit",
+									"value": "1",
+									"disabled": true
+								},
+								{
+									"key": "sortBy",
+									"value": "averageRating",
+									"disabled": true
+								},
+								{
+									"key": "sortOrder",
+									"value": "desc",
+									"disabled": true
+								},
+								{
+									"key": "name",
+									"value": "dr sultana",
+									"disabled": true
+								},
+								{
+									"key": "email",
+									"value": "drwanurkha2n@example.com",
+									"disabled": true
+								},
+								{
+									"key": "contactNo",
+									"value": "01738269416",
+									"disabled": true
+								},
+								{
+									"key": "designation",
+									"value": "Consultant (Medicine)",
+									"disabled": true
+								},
+								{
+									"key": "searchTerm",
+									"value": "wanur",
+									"disabled": true
+								},
+								{
+									"key": "specialiies",
+									"value": "medicien",
+									"disabled": true
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "getSingleDoctor",
+					"request": {
+						"method": "GET",
+						"header": [
+							{
+								"key": "Authorization",
+								"value": "{{adminToken}}",
+								"type": "text"
+							}
+						],
+						"url": {
+							"raw": "{{url}}/doctor/0fc49ad2-433f-4547-bd95-a5742ab42144",
+							"host": [
+								"{{url}}"
+							],
+							"path": [
+								"doctor",
+								"0fc49ad2-433f-4547-bd95-a5742ab42144"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "deleteDoctorData",
+					"request": {
+						"method": "DELETE",
+						"header": [
+							{
+								"key": "Authorization",
+								"value": "{{adminToken}}",
+								"type": "text"
+							}
+						],
+						"url": {
+							"raw": "{{url}}/doctor/0fc49ad2-433f-4547-bd95-a5742ab42144",
+							"host": [
+								"{{url}}"
+							],
+							"path": [
+								"doctor",
+								"0fc49ad2-433f-4547-bd95-a5742ab42144"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "softDeleteDoctor",
+					"request": {
+						"method": "DELETE",
+						"header": [
+							{
+								"key": "Authorization",
+								"value": "{{adminToken}}",
+								"type": "text"
+							}
+						],
+						"url": {
+							"raw": "{{url}}/doctor/soft/21523212-516e-4ae1-a9c1-a4bc5fe50cce",
+							"host": [
+								"{{url}}"
+							],
+							"path": [
+								"doctor",
+								"soft",
+								"21523212-516e-4ae1-a9c1-a4bc5fe50cce"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "updateDoctorData",
+					"request": {
+						"method": "PATCH",
+						"header": [
+							{
+								"key": "Authorization",
+								"value": "{{adminToken}}",
+								"type": "text"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n \"doctorData\":{\r\n    \"name\": \"dr sultana\"\r\n    },\r\n   \"specialities\":[\r\n   \r\n     {\r\n        \"specialitiesId\":\"e393aae6-dd71-4893-b0e1-5b6f87630be9\",\r\n        \"isDelete\":true\r\n    }\r\n    \r\n          ] \r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{url}}/doctor/update/21523212-516e-4ae1-a9c1-a4bc5fe50cce",
+							"host": [
+								"{{url}}"
+							],
+							"path": [
+								"doctor",
+								"update",
+								"21523212-516e-4ae1-a9c1-a4bc5fe50cce"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "patient",
+			"item": [
+				{
+					"name": "getAllPatient",
+					"request": {
+						"method": "GET",
+						"header": [
+							{
+								"key": "Authorization",
+								"value": "{{adminToken}}",
+								"type": "text"
+							}
+						],
+						"url": {
+							"raw": "{{url}}/patient",
+							"host": [
+								"{{url}}"
+							],
+							"path": [
+								"patient"
+							],
+							"query": [
+								{
+									"key": "page",
+									"value": "2",
+									"disabled": true
+								},
+								{
+									"key": "limit",
+									"value": "1",
+									"disabled": true
+								},
+								{
+									"key": "sortBy",
+									"value": "createAt",
+									"disabled": true
+								},
+								{
+									"key": "sortOrder",
+									"value": "asc",
+									"disabled": true
+								},
+								{
+									"key": "name",
+									"value": "mijanur",
+									"disabled": true
+								},
+								{
+									"key": "email",
+									"value": "mdmijanurrahman@gmail.com",
+									"disabled": true
+								},
+								{
+									"key": "contactNumber",
+									"value": "0153454656",
+									"disabled": true
+								},
+								{
+									"key": "address",
+									"value": "dhaka,bangladesh",
+									"disabled": true
+								},
+								{
+									"key": "searchTerm",
+									"value": "wanur",
+									"disabled": true
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "getSinglePatientData",
+					"request": {
+						"method": "GET",
+						"header": [
+							{
+								"key": "Authorization",
+								"value": "{{adminToken}}",
+								"type": "text"
+							}
+						],
+						"url": {
+							"raw": "{{url}}/patient/649e48de-8076-4f8c-b4f4-244c48626722",
+							"host": [
+								"{{url}}"
+							],
+							"path": [
+								"patient",
+								"649e48de-8076-4f8c-b4f4-244c48626722"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "updatePatientData",
+					"request": {
+						"method": "PATCH",
+						"header": [
+							{
+								"key": "Authorization",
+								"value": "{{adminToken}}",
+								"type": "text"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"name\":\"md mijanur rahman \",\r\n    \"contactNumber\":\"01518646165\",\r\n    \"address\":\"khulna, bangladesh\",\r\n    \"patientHealthData\":{\r\n       \"gender\":\"MALE\",\r\n       \"bloodGroup\":\"O_POSITIVE\",\r\n       \"dateOfBirth\":\"12-12-2001\",\r\n       \"height\":\"172 cm\",\r\n       \"weight\" : \"62kg\"\r\n    }\r\n   \r\n        \r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{url}}/patient/649e48de-8076-4f8c-b4f4-244c48626722",
+							"host": [
+								"{{url}}"
+							],
+							"path": [
+								"patient",
+								"649e48de-8076-4f8c-b4f4-244c48626722"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "deletePatientData",
+					"request": {
+						"method": "DELETE",
+						"header": [
+							{
+								"key": "Authorization",
+								"value": "{{adminToken}}",
+								"type": "text"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"name\":\"md mijanur rahman \",\r\n    \"contactNumber\":\"01518646165\",\r\n    \"address\":\"khulna, bangladesh\",\r\n    \"patientHealthData\":{\r\n       \"gender\":\"MALE\",\r\n       \"bloodGroup\":\"O_POSITIVE\",\r\n       \"dateOfBirth\":\"12-12-2001\",\r\n       \"height\":\"172 cm\",\r\n       \"weight\" : \"62kg\"\r\n    }\r\n   \r\n        \r\n}"
+						},
+						"url": {
+							"raw": "{{url}}/patient/649e48de-8076-4f8c-b4f4-244c48626722",
+							"host": [
+								"{{url}}"
+							],
+							"path": [
+								"patient",
+								"649e48de-8076-4f8c-b4f4-244c48626722"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "softDeletePatientData",
+					"request": {
+						"method": "DELETE",
+						"header": [
+							{
+								"key": "Authorization",
+								"value": "{{adminToken}}",
+								"type": "text"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"name\":\"md mijanur rahman \",\r\n    \"contactNumber\":\"01518646165\",\r\n    \"address\":\"khulna, bangladesh\",\r\n    \"patientHealthData\":{\r\n       \"gender\":\"MALE\",\r\n       \"bloodGroup\":\"O_POSITIVE\",\r\n       \"dateOfBirth\":\"12-12-2001\",\r\n       \"height\":\"172 cm\",\r\n       \"weight\" : \"62kg\"\r\n    }\r\n   \r\n        \r\n}"
+						},
+						"url": {
+							"raw": "{{url}}/patient/soft/a716d92c-5f6b-4aad-a4fc-cd5a66ae305d",
+							"host": [
+								"{{url}}"
+							],
+							"path": [
+								"patient",
+								"soft",
+								"a716d92c-5f6b-4aad-a4fc-cd5a66ae305d"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "schedule",
+			"item": [
+				{
+					"name": "createSchedule",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "Authorization",
+								"value": "{{adminToken}}",
+								"type": "text"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"startDate\":\"2024-10-12\",\r\n    \"endDate\":\"2024-10-13\",\r\n    \"startTime\":\"11:30\",\r\n    \"endTime\":\"15:00\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{url}}/schedule/create-schedule",
+							"host": [
+								"{{url}}"
+							],
+							"path": [
+								"schedule",
+								"create-schedule"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "getAllSchedule",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"method": "GET",
+						"header": [
+							{
+								"key": "Authorization",
+								"value": "{{doctorToken}}",
+								"type": "text"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"startDate\":\"2024-06-12\",\r\n    \"endDate\":\"2024-06-13\",\r\n    \"startTime\":\"11:30\",\r\n    \"endTime\":\"15:00\"\r\n}"
+						},
+						"url": {
+							"raw": "{{url}}/schedule",
+							"host": [
+								"{{url}}"
+							],
+							"path": [
+								"schedule"
+							],
+							"query": [
+								{
+									"key": "startDate",
+									"value": "2024-06-13T11:30:00.000Z",
+									"disabled": true
+								},
+								{
+									"key": "endDate",
+									"value": "2024-06-13T13:30:00.000Z",
+									"disabled": true
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "getSingleSchedule",
+					"request": {
+						"method": "GET",
+						"header": [
+							{
+								"key": "Authorization",
+								"value": "{{doctorToken}}",
+								"type": "text"
+							}
+						],
+						"url": {
+							"raw": "{{url}}/schedule/859fa873-cc1f-41b4-9791-8636456fde62",
+							"host": [
+								"{{url}}"
+							],
+							"path": [
+								"schedule",
+								"859fa873-cc1f-41b4-9791-8636456fde62"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "deleteSchedule",
+					"request": {
+						"method": "DELETE",
+						"header": [
+							{
+								"key": "Authorization",
+								"value": "{{adminToken}}",
+								"type": "text"
+							}
+						],
+						"url": {
+							"raw": "{{url}}/schedule/079aabc8-aaeb-4d13-9b25-30f320da2a9c",
+							"host": [
+								"{{url}}"
+							],
+							"path": [
+								"schedule",
+								"079aabc8-aaeb-4d13-9b25-30f320da2a9c"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "doctorSchedule",
+			"item": [
+				{
+					"name": "createDoctorSchedule",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "Authorization",
+								"value": "{{doctorToken}}",
+								"type": "text"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"scheduleIds\":[\r\n        \"079aabc8-aaeb-4d13-9b25-30f320da2a9c\",\"35990dd1-1cad-4beb-8a8c-4063e5fa04fc\",\"ce0d3919-8999-4339-bace-41c2d7865da5\",\"e0e6038b-cab1-407f-b50f-129ea298637f\"\r\n    ]\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{url}}/doctor-schedule",
+							"host": [
+								"{{url}}"
+							],
+							"path": [
+								"doctor-schedule"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "getDoctorSchedule",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"method": "GET",
+						"header": [
+							{
+								"key": "Authorization",
+								"value": "{{doctorToken}}",
+								"type": "text"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"scheduleIds\":[\r\n        \"079aabc8-aaeb-4d13-9b25-30f320da2a9c\",\"35990dd1-1cad-4beb-8a8c-4063e5fa04fc\",\"ce0d3919-8999-4339-bace-41c2d7865da5\",\"e0e6038b-cab1-407f-b50f-129ea298637f\"\r\n    ]\r\n}"
+						},
+						"url": {
+							"raw": "{{url}}/doctor-schedule/my-schedule?isBooked=false",
+							"host": [
+								"{{url}}"
+							],
+							"path": [
+								"doctor-schedule",
+								"my-schedule"
+							],
+							"query": [
+								{
+									"key": "startDate",
+									"value": "2024-06-12T11:30:00.000Z",
+									"disabled": true
+								},
+								{
+									"key": "endDate",
+									"value": "2024-06-12T14:30:00.000Z",
+									"disabled": true
+								},
+								{
+									"key": "isBooked",
+									"value": "false"
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "deleteDoctorSchedule",
+					"request": {
+						"method": "DELETE",
+						"header": [
+							{
+								"key": "Authorization",
+								"value": "{{doctorToken}}",
+								"type": "text"
+							}
+						],
+						"url": {
+							"raw": "{{url}}/doctor-schedule/my-schedule/ce0d3919-8999-4339-bace-41c2d7865da5",
+							"host": [
+								"{{url}}"
+							],
+							"path": [
+								"doctor-schedule",
+								"my-schedule",
+								"ce0d3919-8999-4339-bace-41c2d7865da5"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "getAllDoctorSchedule",
+					"request": {
+						"method": "GET",
+						"header": [
+							{
+								"key": "Authorization",
+								"value": "{{adminToken}}",
+								"type": "text"
+							}
+						],
+						"url": {
+							"raw": "{{url}}/doctor-schedule/all-doctor-schedule?page=1&limit=10",
+							"host": [
+								"{{url}}"
+							],
+							"path": [
+								"doctor-schedule",
+								"all-doctor-schedule"
+							],
+							"query": [
+								{
+									"key": "name",
+									"value": "dr wanur",
+									"disabled": true
+								},
+								{
+									"key": "email",
+									"value": "drwanurkhan@example.com",
+									"disabled": true
+								},
+								{
+									"key": "isBooked",
+									"value": "true",
+									"disabled": true
+								},
+								{
+									"key": "searchTerm",
+									"value": "dr sultana",
+									"disabled": true
+								},
+								{
+									"key": "page",
+									"value": "1"
+								},
+								{
+									"key": "limit",
+									"value": "10"
+								}
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "appointment",
+			"item": [
+				{
+					"name": "createAppointment",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "Authorization",
+								"value": "{{patientToken}}",
+								"type": "text"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"doctorId\": \"21523212-516e-4ae1-a9c1-a4bc5fe50cce\",\r\n    \"scheduleId\": \"e0e6038b-cab1-407f-b50f-129ea298637f\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{url}}/appointment/create-appointment",
+							"host": [
+								"{{url}}"
+							],
+							"path": [
+								"appointment",
+								"create-appointment"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "getMyAppointment",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"method": "GET",
+						"header": [
+							{
+								"key": "Authorization",
+								"value": "{{doctorToken}}",
+								"type": "text"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"doctorId\":\"21523212-516e-4ae1-a9c1-a4bc5fe50cce\",\r\n    \"scheduleId\":\"35990dd1-1cad-4beb-8a8c-4063e5fa04fc\"\r\n}"
+						},
+						"url": {
+							"raw": "{{url}}/appointment/my-appointment",
+							"host": [
+								"{{url}}"
+							],
+							"path": [
+								"appointment",
+								"my-appointment"
+							],
+							"query": [
+								{
+									"key": "status",
+									"value": "SCHEDULE",
+									"disabled": true
+								},
+								{
+									"key": "paymentStatus",
+									"value": "UNPAID",
+									"disabled": true
+								},
+								{
+									"key": "page",
+									"value": "1",
+									"disabled": true
+								},
+								{
+									"key": "limit",
+									"value": "2",
+									"disabled": true
+								},
+								{
+									"key": "sortBy",
+									"value": "createAt",
+									"disabled": true
+								},
+								{
+									"key": "sortOrder",
+									"value": "desc",
+									"disabled": true
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "get all appointment",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true,
+						"disabledSystemHeaders": {}
+					},
+					"request": {
+						"method": "GET",
+						"header": [
+							{
+								"key": "Authorization",
+								"value": "{{adminToken}}",
+								"type": "text"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"doctorId\": \"21523212-516e-4ae1-a9c1-a4bc5fe50cce\",\r\n    \"scheduleId\": \"35990dd1-1cad-4beb-8a8c-4063e5fa04fc\"\r\n}"
+						},
+						"url": {
+							"raw": "{{url}}/appointment",
+							"host": [
+								"{{url}}"
+							],
+							"path": [
+								"appointment"
+							],
+							"query": [
+								{
+									"key": "status",
+									"value": "INPROGRESS",
+									"disabled": true
+								},
+								{
+									"key": "paymentStatus",
+									"value": "PAID",
+									"disabled": true
+								},
+								{
+									"key": "page",
+									"value": "1",
+									"disabled": true
+								},
+								{
+									"key": "limit",
+									"value": "10",
+									"disabled": true
+								},
+								{
+									"key": "sortBy",
+									"value": "createAt",
+									"disabled": true
+								},
+								{
+									"key": "sortOrder",
+									"value": "desc",
+									"disabled": true
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "change appointment status",
+					"protocolProfileBehavior": {
+						"disabledSystemHeaders": {}
+					},
+					"request": {
+						"method": "PATCH",
+						"header": [
+							{
+								"key": "Authorization",
+								"value": "{{doctorToken}}",
+								"type": "text"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"status\":\"COMPLETED\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{url}}/appointment/change-status/bca5db40-36e9-4272-8593-dbee997d457b",
+							"host": [
+								"{{url}}"
+							],
+							"path": [
+								"appointment",
+								"change-status",
+								"bca5db40-36e9-4272-8593-dbee997d457b"
+							],
+							"query": [
+								{
+									"key": "status",
+									"value": "INPROGRESS",
+									"disabled": true
+								},
+								{
+									"key": "paymentStatus",
+									"value": "PAID",
+									"disabled": true
+								}
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "payment",
+			"item": [
+				{
+					"name": "init payment",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"url": {
+							"raw": "{{url}}/payment/init-payment/1a943884-e55e-48c8-b9dd-17619cab5023",
+							"host": [
+								"{{url}}"
+							],
+							"path": [
+								"payment",
+								"init-payment",
+								"1a943884-e55e-48c8-b9dd-17619cab5023"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "paymentValidation",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{url}}/payment/ipn?tran_id=ph-health-2025_10_6_22_17_23",
+							"host": [
+								"{{url}}"
+							],
+							"path": [
+								"payment",
+								"ipn"
+							],
+							"query": [
+								{
+									"key": "HTTP POST Parameters will be throw to the IPN_HTTP_URL as amount",
+									"value": "1150.00",
+									"disabled": true
+								},
+								{
+									"key": "bank_tran_id",
+									"value": "151114130739MqCBNx5",
+									"disabled": true
+								},
+								{
+									"key": "card_brand",
+									"value": "VISA",
+									"disabled": true
+								},
+								{
+									"key": "card_issuer",
+									"value": "BRAC+BANK%2C+LTD.",
+									"disabled": true
+								},
+								{
+									"key": "card_issuer_country",
+									"value": "Bangladesh",
+									"disabled": true
+								},
+								{
+									"key": "card_issuer_country_code",
+									"value": "BD",
+									"disabled": true
+								},
+								{
+									"key": "card_no",
+									"value": "432149XXXXXX0667",
+									"disabled": true
+								},
+								{
+									"key": "card_type",
+									"value": "VISA-Brac+bank¤cy=BDT",
+									"disabled": true
+								},
+								{
+									"key": "status",
+									"value": "VALID",
+									"disabled": true
+								},
+								{
+									"key": "store_amount",
+									"value": "1104.00",
+									"disabled": true
+								},
+								{
+									"key": "store_id",
+									"value": "mtit68e0f88b936ef",
+									"disabled": true
+								},
+								{
+									"key": "tran_date",
+									"value": "2015-11-14+13%3A07%3A12",
+									"disabled": true
+								},
+								{
+									"key": "tran_id",
+									"value": "ph-health-2025_10_6_22_17_23"
+								},
+								{
+									"key": "val_id",
+									"value": "151114130742Bj94IBUk4uE5GRj",
+									"disabled": true
+								},
+								{
+									"key": "verify_sign",
+									"value": "de32b0e96ef38fb26cee769d10d9a4cf",
+									"disabled": true
+								},
+								{
+									"key": "verify_key",
+									"value": "amount%2Cbank_tran_id%2Ccard_brand%2Ccard_issuer%2Ccard_issuer_country%2Ccard_issuer_country_code%2Ccard_no%2Ccard_type%2Ccurrency%2Cstatus%2Cstore_amount%2Cstore_id%2Ctran_date%2Ctran_id%2Cval_id ",
+									"disabled": true
+								}
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "prescription",
+			"item": [
+				{
+					"name": "create prescription",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "Authorization",
+								"value": "{{doctorToken}}",
+								"type": "text"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"appointmentId\":\"bca5db40-36e9-4272-8593-dbee997d457b\",\r\n    \"instruction\" : \"<p>this is your prescription</p><p> you should diet</p>\",\r\n    \"followUpDate\" : \"2025-11-08T20:17:23.567Z\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{url}}/prescription/create-prescription",
+							"host": [
+								"{{url}}"
+							],
+							"path": [
+								"prescription",
+								"create-prescription"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "get patient prescription",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"method": "GET",
+						"header": [
+							{
+								"key": "Authorization",
+								"value": "{{patientToken}}",
+								"type": "text"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"appointmentId\":\"bca5db40-36e9-4272-8593-dbee997d457b\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{url}}/prescription/my-prescription",
+							"host": [
+								"{{url}}"
+							],
+							"path": [
+								"prescription",
+								"my-prescription"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "reviews",
+			"item": [
+				{
+					"name": "create reviews",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "Authorization",
+								"value": "{{patientToken}}",
+								"type": "text"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"appointmentId\":\"bca5db40-36e9-4272-8593-dbee997d457b\",\r\n    \"rating\":4.5,\r\n    \"comment\":\"thanks for good services \"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{url}}/reviews/create-reviews",
+							"host": [
+								"{{url}}"
+							],
+							"path": [
+								"reviews",
+								"create-reviews"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "get all reviews",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "Authorization",
+								"value": "{{adminToken}}",
+								"type": "text"
+							}
+						],
+						"url": {
+							"raw": "{{url}}/reviews?email=drwanurkhan@example.com",
+							"host": [
+								"{{url}}"
+							],
+							"path": [
+								"reviews"
+							],
+							"query": [
+								{
+									"key": "email",
+									"value": "drwanurkhan@example.com"
+								}
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "meta",
+			"item": [
+				{
+					"name": "get meta data",
+					"request": {
+						"method": "GET",
+						"header": [
+							{
+								"key": "Authorization",
+								"value": "{{superAdmintoken}}",
+								"type": "text"
+							}
+						],
+						"url": {
+							"raw": "{{url}}/meta",
+							"host": [
+								"{{url}}"
+							],
+							"path": [
+								"meta"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		}
+	],
+	"event": [
+		{
+			"listen": "prerequest",
+			"script": {
+				"type": "text/javascript",
+				"packages": {},
+				"requests": {},
+				"exec": [
+					""
+				]
+			}
+		},
+		{
+			"listen": "test",
+			"script": {
+				"type": "text/javascript",
+				"packages": {},
+				"requests": {},
+				"exec": [
+					""
+				]
+			}
+		}
+	],
+	"variable": [
+		{
+			"key": "url",
+			"value": ""
+		},
+		{
+			"key": "adminToken",
+			"value": ""
+		},
+		{
+			"key": "patientToken",
+			"value": ""
+		},
+		{
+			"key": "doctorToken",
+			"value": ""
+		},
+		{
+			"key": "superAdmintoken",
+			"value": ""
+		}
+	]
+}
